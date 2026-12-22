@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/social",
+    "name": "pengdeyou/phpboot-social",
     "description": "PHP 家族的 第三方登录统一抽象：授权 URL、state 一次性校验、token 表单与解析、PKCE、用户信息映射（对齐家族 SOCIAL-BEHAVIOR 规范 J01~J20）",
     "type": "library",
     "license": "Apache-2.0",
